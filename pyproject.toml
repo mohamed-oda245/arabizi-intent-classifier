@@ -1,0 +1,8 @@
+[project]
+name = "arabizi-intent-classifier"
+version = "0.1.0"
+description = "Small dependency-free intent classifier for Arabic, Franco-Arabic and English clinic messages"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
