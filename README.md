@@ -30,7 +30,7 @@ Read this carefully:
 ## Run it
 
 ```bash
-python -m unittest discover -s tests          # 10 tests
+python -m unittest discover -s tests -t tests  # 10 tests
 cd src && python -m intentclf                 # table above
 cd src && python -m intentclf -v -m           # confusion matrices and every miss
 ```
