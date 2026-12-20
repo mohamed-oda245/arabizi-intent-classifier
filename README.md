@@ -1,5 +1,7 @@
 # Arabizi Intent Classifier
 
+[![tests](https://github.com/mohamed-oda245/arabizi-intent-classifier/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamed-oda245/arabizi-intent-classifier/actions/workflows/tests.yml)
+
 A small text classifier, written from scratch in plain Python with no dependencies, that sorts clinic WhatsApp messages into six intents: `price`, `booking`, `human`, `urgent`, `hours`, `other`. It reads Egyptian Arabic, English and Franco-Arabic (Arabic typed in Latin letters and digits, like "3ayez a7gez mo3ad bokra").
 
 It exists to answer one question: do you need a hand-written Franco dictionary, or can a model learn Franco from a few examples? On this small set, a model does better than keyword rules.
