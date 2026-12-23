@@ -61,7 +61,8 @@ def main():
             a, b = names[i], names[j]
             a_only, b_only, p = mcnemar_exact(correct[a], correct[b])
             verdict = "not separable on this set" if p >= 0.05 else "gap holds on this set"
-            print(f"  {a} vs {b}: {a} alone right {a_only}, {b} alone right {b_only}, p={p:.3f} ({verdict})")
+            shown = "<0.001" if p < 0.001 else f"{p:.3f}"
+            print(f"  {a} vs {b}: {a} alone right {a_only}, {b} alone right {b_only}, p={shown} ({verdict})")
     if "-m" in sys.argv:
         for name, m in fitted[1:]:
             for text, y in test:
